@@ -1,0 +1,23 @@
+{
+  "name": "Example Dental: search health",
+  "domain": "example.com",
+  "leader": "example.net",
+  "competitors": ["example.net", "example.org"],
+  "location_name": "Canada",
+  "serp_location_name": "Toronto,Ontario,Canada",
+  "language_code": "en",
+  "brand_keyword": "example dental",
+  "brand_names": ["Example Dental"],
+  "commercial_pattern": "dentist|clinic|near me|cost|price|emergency|book",
+  "sitemap_url": "https://example.com/sitemap.xml",
+  "targets": { "brand_position": 1, "days_since_content_update": 30 },
+  "tracked_keywords": [
+    "example dental",
+    "dentist toronto",
+    "emergency dentist toronto",
+    "teeth whitening toronto",
+    "dental implants cost ontario"
+  ],
+  "seed_keywords": ["dentist", "dental implants", "teeth whitening"],
+  "relevance_terms": ["dent", "teeth", "tooth", "implant", "whitening", "orthodont"]
+}
